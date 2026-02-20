@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>John Lester Ducay | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color:#fff;
+    scroll-behavior:smooth;
+}
+
+/* NAVIGATION */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:18px 0;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+    padding:8px 16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00f2fe;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    background: linear-gradient(120deg,#00c6ff,#0072ff);
+}
+
+/* ✅ BIG RESUME STYLE SQUARE IMAGE */
+.hero img{
+    width:250px;
+    height:250px;
+    border-radius:0; /* Perfect square */
+    object-fit:cover;
+    border:4px solid #fff;
+    margin-bottom:30px;
+}
+
+/* Name & Title */
+.hero h1{
+    font-size:52px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    opacity:0.9;
+}
+
+/* SECTION */
+section{
+    padding:80px 20px;
+    text-align:center;
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s ease;
+}
+
+section.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h2{
+    font-size:36px;
+    margin-bottom:40px;
+    color:#00f2fe;
+}
+
+/* CARDS */
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:30px;
+    width:300px;
+    border-radius:20px;
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.1);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00f2fe;
+}
+
+/* SKILLS */
+.skill{
+    margin:18px 0;
+    text-align:left;
+}
+
+.skill-name{
+    margin-bottom:6px;
+}
+
+.skill-bar{
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:12px;
+    width:0;
+    background:linear-gradient(90deg,#00f2fe,#4facfe);
+    border-radius:20px;
+    transition:width 2s ease;
+}
+
+/* CONTACT */
+.contact-box{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:20px;
+    max-width:500px;
+    margin:auto;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f2027;
+    font-size:14px;
+    opacity:0.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .card-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero img{
+        width:200px;
+        height:200px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#objective">Objective</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="about">
+    <img src="4199f4c9-549f-44bf-8063-37aed8551ca4.jpg" alt="John Lester Ducay">
+    <h1>John Lester S. Ducay</h1>
+    <p>BS Information Technology | 3rd Year</p>
+</section>
+
+<section id="objective">
+    <h2>Career Objective</h2>
+    <p>I am a dedicated third-year BS Information Technology student seeking opportunities to apply my knowledge in web and mobile application development. I aim to continuously improve my technical skills, gain practical experience, and contribute to innovative and efficient technology solutions.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Frontend</h3>
+            <div class="skill">
+                <div class="skill-name">HTML</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">CSS</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <div class="skill">
+                <div class="skill-name">Python</div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Bantayan Furniture Online System</h3>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-box">
+        <p>Email: lesterjohnducay19@gmail.com</p>
+        <p>Location: Madridejos, Cebu</p>
+        <p>GitHub: github.com/johnlesterducay19-crl</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 John Lester Ducay | All Rights Reserved
+</footer>
+
+<script>
+window.addEventListener('load', () => {
+    document.querySelectorAll('.skill-fill').forEach(bar => {
+        bar.style.width = bar.getAttribute('data-width');
+    });
+
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('visible');
+            }
+        });
+    }, {threshold: 0.2});
+    sections.forEach(sec => observer.observe(sec));
+});
+</script>
+
+</body>
+</html>
